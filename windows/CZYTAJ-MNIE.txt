@@ -1,0 +1,63 @@
+The_Gra 2.0 - wersja dla Windows
+
+URUCHOMIENIE
+Rozpakuj ZIP i kliknij dwukrotnie gra.exe.
+Nie trzeba instalować bibliotek, terminala, kompilatora ani Linuxa.
+Gra działa lokalnie i nie wymaga internetu.
+Wersja 64-bitowa, przeznaczona dla Windows 10 i Windows 11.
+
+MENU
+Start - nowa gra.
+Language / Język - wybór angielskiego lub polskiego dla całej gry.
+Endings / Zakończenia - galeria odkrytych finałów, bez zdradzania pozostałych.
+Po galerii poruszasz się strzałkami, WASD lub Tabem.
+Enter lub kliknięcie otwiera podpowiedź, również dla nieodkrytych finałów.
+Cyfry 1–9 otwierają odpowiednią podpowiedź; 0 lub Esc wraca do menu.
+Przyciski można kliknąć myszą lub wybrać strzałkami i Enterem.
+Można też używać WASD oraz klawiszy 1, 2 i 3.
+Tab zawsze przesuwa zaznaczenie w dół; koniec listy prowadzi do jej początku.
+Przytrzymanie D przez 2 sekundy w głównym menu resetuje odkryte
+zakończenia i historię przeczytanych tekstów. Wybrany język pozostaje.
+Angielski jest domyślny przy pierwszym uruchomieniu.
+
+STEROWANIE W GRZE
+Dowolny klawisz - przejście do kolejnego tekstu.
+Kliknięcie myszą - przejście do kolejnego tekstu.
+D przy znanym tekście - pomijanie kolejnych przeczytanych tekstów.
+Nowe teksty, wybory i wymiany przedmiotów zatrzymują pomijanie.
+Obrażenia i nagrody zdarzeń naliczają się również przy pomijaniu.
+W / strzałka w górę - ruch w górę.
+S / strzałka w dół - ruch w dół.
+D / strzałka w prawo - ruch w prawo.
+Wybory w wydarzeniach - klawisze wskazane na ekranie.
+F11 - przełączanie pełnego ekranu.
+Esc - wyjście z gry; w podmenu i na ekranie zakończenia: powrót do menu.
+Po zakończeniu użyj przycisku Return to menu / Powrót do menu.
+
+Gra zachowuje oryginalną fabułę, zasady ruchu i zakończenia.
+Każda nowa gra rozpoczyna się od początku.
+Wybrany język, odkryte zakończenia i historia przeczytanych tekstów
+zapisują się automatycznie poza folderem gry, w danych użytkownika.
+Po ponownym uruchomieniu wracasz do menu i zaczynasz grę od początku.
+Pozycja, przedmioty i miejsce w dialogu nie są zapisywane.
+
+ENGLISH
+Double-click gra.exe. No installation or internet connection is required.
+Start begins a fresh game. Language switches the entire game between
+English and Polish. Endings shows discovered endings; the rest stay hidden.
+Navigate the endings with arrows, WASD or Tab. Enter or a click opens a
+hint, even for an undiscovered ending. Keys 1–9 open the matching hint.
+Back returns to the list; 0 or Esc on the list returns to the main menu.
+Click the buttons, or use arrow keys/WASD and Enter. Keys 1/2/3 also work.
+Tab always moves down; navigation wraps from the bottom to the top.
+Hold D for 2 seconds in the main menu to reset endings and reading history.
+Your language preference is kept.
+In the game, use W/S/D or the arrow keys to move and the indicated keys
+to make choices. Press any key or click to advance dialogue, F11 for full screen.
+D skips previously read text. New text, choices and item exchanges stop skipping.
+Damage, rewards and other event effects still apply when text is skipped.
+After an ending, choose Return to menu to play again.
+Your language preference, discovered endings and reading history are saved
+automatically in your local user data, outside the game folder.
+Restarting opens the menu. Start always begins a fresh playthrough.
+Position, inventory and dialogue position are not saved.

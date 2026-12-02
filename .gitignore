@@ -1,0 +1,10 @@
+.tools/
+zig-toolchain.zip
+zig-downloads.json
+dist/
+progress.dat*
+*-progress.dat*
+*.sav
+saves/
+/Rejestr.ods
+/Przed_Uruchomieniem.txt
