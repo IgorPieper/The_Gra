@@ -10,9 +10,7 @@ You can also use GitHub's **Code → Download ZIP**: the ready-to-play
 `gra.exe` is included in the repository's main folder.
 
 A text-style adventure with nine endings, mouse and keyboard controls,
-English and Polish. English is the default language. Endings and reading
-history are stored locally; every playthrough starts fresh. Player progress
-is never bundled with the game or repository.
+English and Polish.
 
 ## Pobierz i zagraj —> Windows
 
@@ -20,7 +18,7 @@ Pobierz paczkę z **[wydania 2.0](https://github.com/IgorPieper/The_Gra/releases
 rozpakuj i uruchom `gra.exe`. Gotowy EXE znajduje się też w głównym folderze
 repozytorium — wystarczy pobrać projekt przez **Code → Download ZIP**.
 
-Tekstowa gra przygodowa w C++. Oryginalna fabuła i mechanika zostały zachowane.
+Tekstowa gra przygodowa w C++.
 
 ## Uruchamianie w Windows
 
