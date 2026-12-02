@@ -1,6 +1,6 @@
 # The_Gra 2.0
 
-## Download and play — Windows
+## Download and play —> Windows
 
 Download **[The_Gra_2.0_Windows.zip](https://github.com/IgorPieper/The_Gra/releases/download/v2.0/The_Gra_2.0_Windows.zip)**,
 extract it and double-click **gra.exe**. No installation, compiler, extra
@@ -14,7 +14,7 @@ English and Polish. English is the default language. Endings and reading
 history are stored locally; every playthrough starts fresh. Player progress
 is never bundled with the game or repository.
 
-## Pobierz i zagraj — Windows
+## Pobierz i zagraj —> Windows
 
 Pobierz paczkę z **[wydania 2.0](https://github.com/IgorPieper/The_Gra/releases/tag/v2.0)**,
 rozpakuj i uruchom `gra.exe`. Gotowy EXE znajduje się też w głównym folderze
